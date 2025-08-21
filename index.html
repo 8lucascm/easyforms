@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EasyForms</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">EasyForms</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#cadastro">Cadastro</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Bem-vindo ao Site</h1>
+    <p>Cadastre-se e aproveite os nossos serviços</p>
+    <a href="#cadastro" class="btn btn-light fw-bold">Começar</a>
+  </section>
+
+  <!-- Form -->
+  <section id="cadastro" class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="form-section">
+          <h3 class="text-center mb-4">Formulário de Cadastro</h3>
+          <form>
+            <div class="mb-3">
+              <label for="nome" class="form-label">Nome</label>
+              <input 
+                type="text" 
+                id="nome" 
+                class="form-control" 
+                placeholder="Digite seu nome completo" 
+                pattern="^\s*\S+\s+\S+.*$" 
+                title="Digite pelo menos o primeiro e último nome" 
+                required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">E-mail</label>
+              <input 
+                type="email" 
+                id="email" 
+                class="form-control" 
+                placeholder="Digite seu e-mail" 
+                required>
+            </div>
+            <div class="mb-3">
+              <label for="telefone" class="form-label">Telefone</label>
+              <input 
+                type="tel" 
+                id="telefone" 
+                class="form-control" 
+                placeholder="(00) 00000-0000" 
+                pattern="^\d{10,11}$" 
+                title="Digite apenas números (10 ou 11 dígitos)" 
+                required>
+            </div>
+            <button type="submit" class="btn btn-custom w-100">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="container my-5">
+    <div class="text-center">
+      <h2>Sobre Nós</h2>
+      <p>Este site foi desenvolvido para demonstração de formulários responsivos utilizando HTML, CSS, JavaScript e Bootstrap.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 - Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
